@@ -1,23 +1,39 @@
-🌸 LILY-3D
+Flowers-3D
 
-An interactive 3D flower experience built with WebGL.
+An Interactive 3D Flower Experience
 
-LILY-3D is a real-time 3D flower visualizer that renders detailed floral structures using custom JavaScript geometry, procedural point generation, and WebGL.
+A collection of flowers brought to life through WebGL, procedural geometry, and real-time animation.
 
-Explore three different flowers, rotate them freely, zoom in, and watch their surfaces subtly move with animated effects.
+LILY-3D is an interactive 3D flower visualizer featuring procedurally generated floral structures. Explore different flower varieties, rotate them from any angle, zoom in on their details, and experience subtle animations that bring each creation to life.
+
+---
 
 ✨ Features
 
-- Three flower modes
-  - 🌺 Lily — detailed multi-flower arrangement with leaves, stems, buds and stamens.
-  - 🌹 Rose — layered spiral petals with a partially opened rosebud.
-  - 🌸 Sakura — cherry blossom arrangement with multiple five-petal flowers and branches.
-- Interactive 3D controls — rotate and zoom freely.
-- Procedural geometry — flowers are constructed from generated points and custom mathematical surfaces.
-- Animated effects — subtle breathing motion, surface ripples, and shimmering details.
-- Point-based rendering — detailed structures rendered through WebGL.
-- Responsive experience — supports mouse, touch, and mobile gestures.
-- Minimal interface — clean, distraction-free black background.
+🌺 Three Unique Flower Experiences
+
+- Lily — An intricate floral arrangement featuring multiple blooms, detailed petals, leaves, stems, buds, and stamens.
+- Rose — A layered rose with spiral-arranged petals, rich colours, and a partially opened bud.
+- Sakura — A cherry blossom arrangement featuring delicate five-petal flowers, branches, and drifting petals.
+
+⚡ Interactive 3D Experience
+
+- Real-time 3D rendering powered by WebGL.
+- Freely rotate and explore the flowers.
+- Smooth zoom controls.
+- Touch and gesture support for mobile devices.
+- Animated surface movement, subtle ripples, and shimmering details.
+- Minimal, distraction-free interface.
+
+🧬 Procedural Rendering
+
+- Custom mathematical geometry.
+- Procedural point generation.
+- Detailed petal surfaces and floral structures.
+- Custom GLSL shaders.
+- Dynamic lighting and colour variation.
+
+---
 
 🎮 Controls
 
@@ -26,47 +42,69 @@ Rotate| Click and drag
 Zoom| Mouse scroll
 Touch rotation| One-finger drag
 Touch zoom| Two-finger pinch
-Pause / Resume animation| Spacebar
-Change flower| Lily / Rose / Sakura buttons
+Pause / Resume| Spacebar
+Switch flowers| Lily / Rose / Sakura buttons
 
-🛠️ Built With
+---
+
+🛠️ Technology
+
+Built using:
 
 - HTML5
 - CSS3
 - JavaScript
 - WebGL
-- GLSL shaders
-- Procedural mathematics
+- GLSL Shaders
+- Procedural Mathematics
 
-No external libraries or frameworks are required.
+No external libraries or frameworks required.
 
-🚀 Run Locally
+---
 
-1. Clone this repository:
-   
-   git clone https://github.com/lordprashil/LILY-3D.git
+🚀 Getting Started
 
-2. Open the project folder.
+Run Locally
 
-3. Open "flowers.html" in a modern browser with WebGL support.
+1. Clone the repository
 
-4. Or download the file directly in your phone or tablet from GitHub app.
+git clone https://github.com/lordprashil/Flowers-3D.git
 
-That's it. No installation or build process required
+2. Open the project folder
+
+cd Flowers-3D
+
+3. Launch the experience
+
+Open "flowers.html" in a modern browser with WebGL support.
+
+On Mobile
+
+You can also download "flowers.html" directly from the GitHub repository to your phone or tablet and open it in a compatible browser.
+
+No installation, dependencies, or build process required.
+
+---
 
 📁 Project Structure
 
-LILY-3D/
+Flowers-3D/
 │
 ├── flowers.html
 └── README.md
+
+---
 
 👨‍💻 Creator
 
 LORDPRASHIL
 
-Designed and developed independently.
+Independently designed and developed.
 
 ---
 
-Three flowers. One interactive 3D experience. 🌸
+<div align="center">Three Flowers. One Interactive 3D Experience. 🌸
+
+Built with code. Brought to life in 3D.
+
+</div>
