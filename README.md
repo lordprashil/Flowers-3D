@@ -1,10 +1,10 @@
-Flowers-3D
+🌸 Flowers-3D
 
 An Interactive 3D Flower Experience
 
 A collection of flowers brought to life through WebGL, procedural geometry, and real-time animation.
 
-LILY-3D is an interactive 3D flower visualizer featuring procedurally generated floral structures. Explore different flower varieties, rotate them from any angle, zoom in on their details, and experience subtle animations that bring each creation to life.
+Flowers-3D is an interactive 3D flower visualizer featuring procedurally generated floral structures. Explore different flower varieties, rotate them from any angle, zoom in on their details, and experience subtle animations that bring each creation to life.
 
 ---
 
@@ -66,17 +66,15 @@ No external libraries or frameworks required.
 
 Run Locally
 
-1. Clone the repository
+1. Clone the repository:
+   
+   git clone https://github.com/lordprashil/Flowers-3D.git
 
-git clone https://github.com/lordprashil/Flowers-3D.git
+2. Open the project folder:
+   
+   cd Flowers-3D
 
-2. Open the project folder
-
-cd Flowers-3D
-
-3. Launch the experience
-
-Open "flowers.html" in a modern browser with WebGL support.
+3. Open "flowers.html" in a modern browser with WebGL support.
 
 On Mobile
 
