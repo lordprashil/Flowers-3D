@@ -86,11 +86,10 @@ No installation, dependencies, or build process required.
 
 📁 Project Structure
 
+
 Flowers-3D/
-│
 ├── flowers.html
 └── README.md
-
 ---
 
 👨‍💻 Creator
