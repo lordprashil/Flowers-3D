@@ -83,13 +83,14 @@ You can also download "flowers.html" directly from the GitHub repository to your
 No installation, dependencies, or build process required.
 
 ---
-
 📁 Project Structure
 
-
+<pre>
 Flowers-3D/
+│
 ├── flowers.html
 └── README.md
+</pre>
 ---
 
 👨‍💻 Creator
